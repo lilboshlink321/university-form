@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>University Visit Feedback</title>
+</head>
+<body>
+  <h1>University Visit Feedback</h1>
+
+  <form action="http://www.deitel.com" method="post">
+    <fieldset>
+      <legend>Your Info</legend>
+      <label for="name">Name:</label>
+      <input id="name" name="name" type="text" required>
+      <br>
+      <label for="email">E-mail:</label>
+      <input id="email" name="email" type="email" required>
+    </fieldset>
+
+    <fieldset>
+      <legend>What did you like most about the campus?</legend>
+      <label><input type="checkbox" name="likes" value="campus"> Campus</label>
+      <label><input type="checkbox" name="likes" value="students"> Students</label>
+      <label><input type="checkbox" name="likes" value="location"> Location</label>
+      <label><input type="checkbox" name="likes" value="atmosphere"> Atmosphere</label>
+      <label><input type="checkbox" name="likes" value="dorm rooms"> Dorm rooms</label>
+      <label><input type="checkbox" name="likes" value="sports"> Sports</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>How did you become interested in the college?</legend>
+      <label><input type="radio" name="interest_source" value="friends" required> Friends</label>
+      <label><input type="radio" name="interest_source" value="television"> Television</label>
+      <label><input type="radio" name="interest_source" value="Internet"> Internet</label>
+      <label><input type="radio" name="interest_source" value="other"> Other</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Additional comments</legend>
+      <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Enter any comments here"></textarea>
+    </fieldset>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
